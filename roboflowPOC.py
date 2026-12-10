@@ -1,11 +1,12 @@
 # Importing necessary libraries
 from inference_sdk import InferenceHTTPClient
 import cv2
+import os
 
 # Defining API connection to roboflow platform
 client = InferenceHTTPClient(
     api_url="https://detect.roboflow.com",
-    api_key="oyhttZJduhrKFlfI7p2t"
+    api_key=os.environ["ROBOFLOW_API_KEY"]
 )
 
 # Reading image
